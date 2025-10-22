@@ -1,0 +1,2 @@
+module SpringProject14Autowiring {
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+        
+        <bean class ="in.sp.bean.adress"  id ="addId">
+        
+	        <property name="houseno" value="324234"/>
+	        <property name = "street" value="colony"/>
+	        <property name ="name" value="ravi@mailv"/>
+	     </bean>
+	     
+	      
+	      
+	     <bean class ="in.sp.bean.student"  id ="stdId">
+        
+	        <property name="name" value="mani"/>
+	        <property name = "id" value="2312"/>
+	        <property name ="email" value="@gmail.com"/>
+	     </bean>
+	        
+	        
+        
+      </beans>
